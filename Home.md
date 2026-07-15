@@ -2,10 +2,10 @@
 Willkommen in der offiziellen Dokumentation von **KrokenKompass**! 
 Dieses Wiki bietet tiefgehende technische Einblicke in die Architektur, Datenverarbeitung und die Frontend-Implementierung dieses browserbasierten Indoor-Routing-Systems.
 ## Inhaltsverzeichnis
-*   [🏠 Home](Home.md) - Diese Übersichtsseite
-*   [🏗 Architektur & Technologien](Architektur.md) - High-Level-Übersicht des Systems
-*   [⚙️ Backend & Routing-Graph](Backend-Routing.md) - Wie der mathematische Graph aus Geodaten erzeugt wird
-*   [🖥 Frontend & Elm](Frontend-Elm.md) - UI, Ports, Leaflet und der Dijkstra-Algorithmus
+*   [🏠 Home](https://github.com/Der-Mehlmann/KrokenKompass/wiki) - Diese Übersichtsseite
+*   [🏗 Architektur & Technologien](https://github.com/Der-Mehlmann/KrokenKompass/wiki/Architektur-&-Technologien) - High-Level-Übersicht des Systems
+*   [⚙️ Backend & Routing-Graph](https://github.com/Der-Mehlmann/KrokenKompass/wiki/Backend) - Wie der mathematische Graph aus Geodaten erzeugt wird
+*   [🖥 Frontend & Elm](https://github.com/Der-Mehlmann/KrokenKompass/wiki/Frontend) - UI, Ports, Leaflet und der Dijkstra-Algorithmus
 *   [🚀 Installation & Setup](Installation.md) - Lokale Entwicklungsumgebung aufsetzen
 ## Was ist KrokenKompass?
 KrokenKompass löst das Problem der **Indoor-Navigation** in komplexen Gebäudestrukturen ohne den Einsatz von teurer Hardware (wie Bluetooth-Beacons). Anstelle einer serverseitigen On-Demand-Berechnung nutzt KrokenKompass einen cleveren, zweistufigen Ansatz:
