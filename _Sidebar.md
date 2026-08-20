@@ -16,7 +16,6 @@
 
 #### 🔗 Quick Links
 * 📂 [GitHub Repository](https://github.com/Der-Mehlmann/KrokenKompass)
-* 🌿 [Branch `docs/wiki`](https://github.com/Der-Mehlmann/KrokenKompass/tree/docs/wiki)
 * 🐛 [Issues & Feedback](https://github.com/Der-Mehlmann/KrokenKompass/issues)
 
 ---
