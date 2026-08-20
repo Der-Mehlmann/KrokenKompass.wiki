@@ -1,5 +1,3 @@
-# ⚙️ Backend & Graphenerstellung
-
 Das "Backend" von KrokenKompass ist ein **Build-Time-Skript** in Node.js ([`Code/backend/build_graph.js`](file:///Users/niklas/WebstormProjects/KrokenKompass/Code/backend/build_graph.js)). Seine Aufgabe ist es, unzählige zweidimensionale Raum-Polygone in ein mathematisches Wegenetzwerk (einen Graphen) zu transformieren.
 
 ---
