@@ -1,2 +1,2 @@
 ---
-**KrokenKompass Wiki:** [🏠 Home](https://github.com/Der-Mehlmann/KrokenKompass/wiki) | [🏗 Architektur](https://github.com/Der-Mehlmann/KrokenKompass/wiki/Architektur-&-Technologien) | [⚙️ Backend & Routing](https://github.com/Der-Mehlmann/KrokenKompass/wiki/Backend) | [🖥 Frontend & Elm](https://github.com/Der-Mehlmann/KrokenKompass/wiki/Frontend) | [🚀 Installation](https://github.com/Der-Mehlmann/KrokenKompass/wiki/Installation-&-Setup)
+**KrokenKompass Wiki:** [🏠 Home](Home) | [⚙️ Backend](⚙️-Backend-&-Graphenerstellung) | [🎨 UI & Theming](🎨-UI,-Theming-&-Design‐System) | [🏗️ Architektur](🏗️-Architektur-&-Technologien) | [🖥️ Frontend](🖥️-Frontend-&-Elm‐Architektur) | [🚀 CI/CD](🚀-Deployment-&-CI-CD-Pipelines) | [🛠️ Setup](🛠️-Installation-&-Developer-Guide)
