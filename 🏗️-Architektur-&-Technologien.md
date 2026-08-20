@@ -1,5 +1,3 @@
-# 🏗️ Architektur & Technologien
-
 KrokenKompass setzt auf eine **strikte Trennung von Datenaufbereitung (Build-Time) und Laufzeitumgebung (Run-Time)**, um maximale Performance, Fehlertoleranz und Skalierbarkeit zu gewährleisten.
 
 ---
