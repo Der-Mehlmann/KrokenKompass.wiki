@@ -1,6 +1,6 @@
 KrokenKompass setzt auf ein klares, modernes und barrierearmes Interface, das sowohl auf Desktop-Bildschirmen als auch auf mobilen Endgeräten (Smartphones auf dem Campus) optimal funktioniert.
 
----
+***
 
 ## 🌓 Dark & Light Mode Architektur
 
@@ -18,6 +18,7 @@ flowchart TD
 ```
 
 ### CSS-Variablen & Bulma-Integration (`style.css`)
+
 ```css
 :root {
     --figma-blue: #007AFF;
@@ -32,7 +33,7 @@ html[data-theme="dark"] {
 }
 ```
 
----
+***
 
 ## 🧭 Das Dual-Logo-System
 
@@ -45,6 +46,7 @@ Um optimalen Kontrast auf allen Hintergründen zu garantieren, schaltet die UI a
 | **Favicon** | Browser-Tab | **Dunkles Logo** | `Code/frontend/svgs/KK-Logo-dark.png` |
 
 ### CSS-Switching-Logik:
+
 ```css
 /* Logo-Umschaltung ohne Flackern per CSS */
 html[data-theme="dark"] .logo-light-mode { display: none !important; }
@@ -53,19 +55,23 @@ html:not([data-theme="dark"]) .logo-light-mode { display: inline-block !importan
 html:not([data-theme="dark"]) .logo-dark-mode { display: none !important; }
 ```
 
----
+***
 
 ## 📱 Responsive Layout & UI-Komponenten
 
 ### 1. Floating Route Pill
+
 Die Sucheingabefelder für Start und Ziel sind als schwebende "Pill"-Komponenten mit Fokus-Animationen und animierten Such-Dropdowns gestaltet.
 
 ### 2. Etagen-Auswahlmenü
+
 Ein vertikales Menü am rechten Bildschirmrand ermöglicht den schnellen Wechsel zwischen den Geschossen (UG bis 5. OG) mit optischer Hervorhebung des aktiven Stockwerks.
 
 ### 3. Responsive Breakpoints
-* **Desktop (≥ 769px):** Vollständige Header- und Footer-Leiste, symmetrische Aktions-Buttons.
-* **Mobile (< 768px):** Angepasste Schriftgrößen (`hero-title-custom`), vertikal gestapelte Buttons und kompakte Header-Abstände für Einhand-Bedienung.
 
----
+*   **Desktop (≥ 769px):** Vollständige Header- und Footer-Leiste, symmetrische Aktions-Buttons.
+*   **Mobile (< 768px):** Angepasste Schriftgrößen (`hero-title-custom`), vertikal gestapelte Buttons und kompakte Header-Abstände für Einhand-Bedienung.
+
+***
+
 *Navigation:* [← Zurück zu Backend & Graphenerstellung](⚙️-Backend-&-Graphenerstellung) | [🏗️ Weiter zu Architektur & Technologien →](🏗️-Architektur-&-Technologien)

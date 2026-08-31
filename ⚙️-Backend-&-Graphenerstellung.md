@@ -1,15 +1,17 @@
 Das "Backend" von KrokenKompass ist ein **Build-Time-Skript** in Node.js ([`Code/backend/build_graph.js`](file:///Users/niklas/WebstormProjects/KrokenKompass/Code/backend/build_graph.js)). Seine Aufgabe ist es, unzählige zweidimensionale Raum-Polygone in ein mathematisches Wegenetzwerk (einen Graphen) zu transformieren.
 
----
+***
 
 ## 📂 Rohdaten & GeoJSON-Struktur
 
 Die Grundrisse liegen als GeoJSON-Dateien im Ordner `Data/` vor:
-* `vsp_etage_-1.json` (Untergeschoss)
-* `vsp_etage_00.json` (Erdgeschoss)
-* `vsp_etage_01.json` bis `vsp_etage_05.json` (1. bis 5. Obergeschoss)
+
+*   `vsp_etage_-1.json` (Untergeschoss)
+*   `vsp_etage_00.json` (Erdgeschoss)
+*   `vsp_etage_01.json` bis `vsp_etage_05.json` (1. bis 5. Obergeschoss)
 
 Jedes Feature (Polygon) enthält Metadaten:
+
 ```json
 {
   "type": "Feature",
@@ -24,7 +26,7 @@ Jedes Feature (Polygon) enthält Metadaten:
 }
 ```
 
----
+***
 
 ## 🧠 Der Transformationsprozess (`build_graph.js`)
 
@@ -41,14 +43,18 @@ flowchart TD
 ```
 
 ### 1. Typ-Klassifizierung (`klassifiziereTyp`)
+
 Die Rohdaten-Werte in `use_type` werden normiert:
-* `tuer`, `eingang`, `lobby`, `durchgang`
-* `vertikal` (Treppenhäuser, Aufzüge)
-* `flur` (Gänge, Wege im Freien)
-* `raum` (Büros, Hörsäle, Seminarräume, Labore, Toiletten)
+
+*   `tuer`, `eingang`, `lobby`, `durchgang`
+*   `vertikal` (Treppenhäuser, Aufzüge)
+*   `flur` (Gänge, Wege im Freien)
+*   `raum` (Büros, Hörsäle, Seminarräume, Labore, Toiletten)
 
 ### 2. Centroid-Ermittlung
+
 Für jedes Feature wird der Repräsentationspunkt (Knoten) ermittelt:
+
 ```javascript
 let centroid = turf.centroid(feature);
 // Fallback bei unregelmäßigen L- oder U-Formen:
@@ -58,14 +64,15 @@ if (!turf.booleanPointInPolygon(centroid, feature)) {
 ```
 
 ### 3. Kantenfindung & Pufferzonen (Toleranzen)
+
 CAD-Pläne weisen oft minimale Lücken (wenige Zentimeter) zwischen Türen und Fluren auf. Ohne Toleranzpuffer würden Räume isoliert bleiben.
 
-* **Standard-Innenraumpuffer:** `1.0 Meter`  
-  *Stellt sicher, dass Türen, Räume und Innenflure zuverlässig Kanten bilden (wichtig z.B. für Gebäude 7724 / VSP 4).*
-* **Outdoor- / Wegebereichspuffer:** `3.0 Meter`  
-  *Verbindet breite Übergänge und Wege auf dem Campus.*
-* **Vertikalpuffer (Treppen/Aufzüge):** `3.0 Meter`  
-  *Gleicht minimale vertikale CAD-Verschiebungen zwischen den Stockwerken aus.*
+*   **Standard-Innenraumpuffer:** `1.0 Meter`\
+    *Stellt sicher, dass Türen, Räume und Innenflure zuverlässig Kanten bilden (wichtig z.B. für Gebäude 7724 / VSP 4).*
+*   **Outdoor- / Wegebereichspuffer:** `3.0 Meter`\
+    *Verbindet breite Übergänge und Wege auf dem Campus.*
+*   **Vertikalpuffer (Treppen/Aufzüge):** `3.0 Meter`\
+    *Gleicht minimale vertikale CAD-Verschiebungen zwischen den Stockwerken aus.*
 
 ### 4. Heuristiken & Strafdistanzen (Penalties)
 
@@ -79,7 +86,7 @@ Der kürzeste geometrische Weg ist nicht immer der logischste menschliche Weg. N
 | **Tür ↔ Tür** | Reale Distanz **+ 500 m** | Verhindert unnötiges Wechseln durch benachbarte Türen. |
 | **Stockwerkwechsel** | Fiktive **5 m** | Simuliert Treppen-/Aufzugskosten. |
 
----
+***
 
 ## 📄 Struktur der Ausgabedatei (`Data/graph.json`)
 
@@ -108,5 +115,6 @@ Die generierte Datei ist extrem kompakt und wird von Elm direkt konsumiert:
 }
 ```
 
----
+***
+
 *Navigation:* [← Zurück zur Home-Seite](Home) | [🎨 Weiter zu UI, Theming & Design-System →](🎨-UI,-Theming-&-Design‐System)
