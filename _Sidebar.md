@@ -6,20 +6,20 @@
 
 #### 📖 Dokumentation
 
-*   🏠 **[Home](Home)**
+*   🏠 **[Home & Projektübersicht](Home)**
 *   ⚙️ **[Backend & Graphenerstellung](⚙️-Backend-&-Graphenerstellung)**
-*   🎨 **[UI, Theming & Design](🎨-UI,-Theming-&-Design‐System)**
+*   🎨 **[UI, Theming & Design-System](🎨-UI,-Theming-&-Design‐System)**
 *   🏗️ **[Architektur & Technologien](🏗️-Architektur-&-Technologien)**
 *   🖥️ **[Frontend & Elm-Architektur](🖥️-Frontend-&-Elm‐Architektur)**
-*   🚀 **[Deployment & Pipelines](🚀-Deployment-&-CI-CD-Pipelines)**
-*   🛠️ **[Installation & Dev Guide](🛠️-Installation-&-Developer-Guide)**
+*   🚀 **[Deployment & CI/CD-Pipelines](🚀-Deployment-&-CI-CD-Pipelines)**
+*   🛠️ **[Installation & Developer Guide](🛠️-Installation-&-Developer-Guide)**
 
 ***
 
 #### 🔗 Quick Links
 
 *   📂 [GitHub Repository](https://github.com/Der-Mehlmann/KrokenKompass)
-*   🌿 [Branch `docs/wiki`](https://github.com/Der-Mehlmann/KrokenKompass/tree/docs/wiki)
+*   📁 [Docs im Repository (`main`)](https://github.com/Der-Mehlmann/KrokenKompass/tree/main/docs)
 *   🐛 [Issues & Feedback](https://github.com/Der-Mehlmann/KrokenKompass/issues)
 
 ***
